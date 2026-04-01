@@ -1,0 +1,11 @@
+=====BEGIN SECURITY.TXT=====
+name=DOER Protocol - Authority Program
+project_url=https://github.com/kusuconsulting/doer
+contacts=email:security@kusuconsulting.com
+policy=https://github.com/kusuconsulting/doer/blob/main/SECURITY.md
+preferred_languages=en
+source_code=https://github.com/kusuconsulting/doer
+source_release=v1.0.0
+auditors=Internal Security Team
+acknowledgements=
+=====END SECURITY.TXT=====

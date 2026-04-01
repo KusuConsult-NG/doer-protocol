@@ -1,0 +1,46 @@
+[toolchain]
+anchor_version = "0.29.0"
+
+[features]
+seeds = false
+skip-lint = false
+
+[programs.mainnet]
+authority = "DvZtr1Ggu61tKa7115Y2vxuTCjdxPvyP7tENTmMYcz5E"
+automation = "89MmpuCkYQzDKNEeDtxxivtt32PbdXLGAosjBDKfUV4X"
+doer = "BDzvmzsg3V53Rc1qXUqXsh9AuBk1pD8abRFxUgmxxhHQ"
+executor_nft = "7mx72xSPwhubsp8bLMPxMye9dCAPuuV14jq7rTg2JRRy"
+executor_swap = "G8oedgkHqGGH2qEDxNbq2QtgJ3Gv8UWTFzKDG8KqSuSB"
+executor_transfer = "5nQoApM7EHD8KLFj69ZUuAf42ri2MByuumgLZEge7V9Z"
+executor_universal = "5Q4yiqqDAjYTPY7ADt24MKrxrLJ9Aiw3MhZn3Zw5V48g"
+protocol_fee_vault = "3wQq5W57c5ZqcAwAubkUGipL16PB3NPdNeP23PbdTCaN"
+
+[programs.devnet]
+authority = "DvZtr1Ggu61tKa7115Y2vxuTCjdxPvyP7tENTmMYcz5E"
+automation = "89MmpuCkYQzDKNEeDtxxivtt32PbdXLGAosjBDKfUV4X"
+doer = "BDzvmzsg3V53Rc1qXUqXsh9AuBk1pD8abRFxUgmxxhHQ"
+executor_nft = "7mx72xSPwhubsp8bLMPxMye9dCAPuuV14jq7rTg2JRRy"
+executor_swap = "G8oedgkHqGGH2qEDxNbq2QtgJ3Gv8UWTFzKDG8KqSuSB"
+executor_transfer = "5nQoApM7EHD8KLFj69ZUuAf42ri2MByuumgLZEge7V9Z"
+executor_universal = "5Q4yiqqDAjYTPY7ADt24MKrxrLJ9Aiw3MhZn3Zw5V48g"
+protocol_fee_vault = "3wQq5W57c5ZqcAwAubkUGipL16PB3NPdNeP23PbdTCaN"
+
+[programs.localnet]
+authority = "BCTrNPhzVganA4NqUvzTu5nqBcLovnsHr7bk2SLV63QM"
+automation = "4V3Q8uVttnSLTzn6v5jFUYj2ABQBk2FJwmzpetKFpneW"
+doer = "DJfn97GGWSnMxdyhLmhAWet1UVqBpNXU8hDUd3LSoj8C"
+executor_nft = "EnFt1NV52r7pJW2us532YfpDjuMMeudNXUh2ZyAt5nfA"
+executor_swap = "27qPxXAsCFrXwKBGgzQhMQpvjndNYoG6A45RrEu6BnZP"
+executor_transfer = "BGZBbng1twGtKwAcNoJEUmZu4gTJdR8V2sLDexouiJmK"
+executor_universal = "2wUiErVconXZYgE9kx1tmUbAUFTNYYLmeBqRb4dJjtMH"
+protocol_fee_vault = "BnPHuVYa2iSbekUx8Gv5t5AEox2hr5kJmS4qkQCzFARG"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"

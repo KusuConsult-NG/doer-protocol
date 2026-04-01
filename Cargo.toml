@@ -1,0 +1,21 @@
+[workspace]
+members = [
+    "programs/authority",
+    "programs/doer",
+    "programs/executor_swap",
+    "programs/executor_transfer",
+    "programs/automation",
+    "programs/executor_universal",
+    "programs/protocol_fee_vault",
+    "programs/executor_nft",
+]
+
+resolver = "2"
+
+[profile.release]
+opt-level = "z"
+debug = false
+split-debuginfo = "packed"
+overflow-checks = true
+
+

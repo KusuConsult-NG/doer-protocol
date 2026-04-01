@@ -1,0 +1,30 @@
+[package]
+name = "executor_swap"
+version = "0.1.0"
+description = "Doer Protocol Swap Executor"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+name = "executor_swap"
+
+[features]
+anchor-debug = []
+custom-heap = []
+custom-panic = []
+
+
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+idl-build = ["anchor-lang/idl-build", "authority/idl-build", "doer/idl-build"]
+
+[dependencies]
+solana-security-txt = "1.1.1"
+anchor-lang = "0.29.0"
+anchor-spl = "0.29.0"
+authority = { path = "../authority", features = ["cpi"] }
+doer = { path = "../doer", features = ["cpi"] }
+protocol_fee_vault = { path = "../protocol_fee_vault", features = ["cpi"] }

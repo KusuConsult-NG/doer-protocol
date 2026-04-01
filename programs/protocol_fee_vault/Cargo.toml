@@ -1,0 +1,22 @@
+[package]
+name = "protocol_fee_vault"
+version = "0.1.0"
+description = "Protocol fee collection vault with governance controls"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+name = "protocol_fee_vault"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+solana-security-txt = "1.1.1"
+anchor-lang = "0.29.0"
+authority = { path = "../authority", features = ["cpi"] }  # FIX HIGH-001
